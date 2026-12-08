@@ -4,9 +4,9 @@
 
 ## Скриншоты
 
-![Слайд 1 — Обложка](screenshots/slide-1.jpg)
+![Слайд 1 — Обложка](screenshots/slide-1.png)
 
-![Слайд 5 — Пример слайда](screenshots/slide-5.jpg)
+![Слайд 5 — Пример слайда](screenshots/slide-5.png)
 
 ## Задача клиента
 
